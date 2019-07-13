@@ -6,10 +6,10 @@
 - [Operands](https://github.com/eknowledger/XPress/wiki#operands)  
 - [expressions](https://github.com/eknowledger/XPress/wiki#expressions)  
   - [Binary Expressions](https://github.com/eknowledger/XPress/wiki#binary-expressions)  
-  - [Unary Expressions](https://github.com/eknowledger/XPress/wiki#unary-expressionss) 
+  - [Unary Expressions](https://github.com/eknowledger/XPress/wiki#unary-expressions) 
   - [Relational Expressions](https://github.com/eknowledger/XPress/wiki#relational-expressions)
   - [Conditional Expressions](https://github.com/eknowledger/XPress/wiki#conditional-expressions)
-  - [Operator Precedence](https://github.com/eknowledger/XPress/wiki#operator-precedences)
+  - [Operator Precedence](https://github.com/eknowledger/XPress/wiki#operator-precedence)
 
 
 

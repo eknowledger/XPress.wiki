@@ -1,5 +1,18 @@
 **XPress** is a simple yet powerful expression language for .net. Create string expression in compile time using binary, unary, relational, and conditional operands; compile it to an efficient boolean `Func` can be evaluated to a boolean value. Xpress supports numerical, text, boolean, null, and variables. 
 
+### Table of Contents  
+- [The Basics](https://github.com/eknowledger/XPress/wiki#the-basics)  
+- [Variables](https://github.com/eknowledger/XPress/wiki#variables)  
+- [Operands](https://github.com/eknowledger/XPress/wiki#operands)  
+- [expressions](https://github.com/eknowledger/XPress/wiki#expressions)  
+  - [Binary Expressions](https://github.com/eknowledger/XPress/wiki#binary-expressions)  
+  - [Unary Expressions](https://github.com/eknowledger/XPress/wiki#unary-expressionss) 
+  - [Relational Expressions](https://github.com/eknowledger/XPress/wiki#relational-expressions)
+  - [Conditional Expressions](https://github.com/eknowledger/XPress/wiki#conditional-expressions)
+  - [Operator Precedence](https://github.com/eknowledger/XPress/wiki#operator-precedences)
+
+
+
 # The Basics
 Create `XpressCompiler` object
 ```csharp

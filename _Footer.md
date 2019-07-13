@@ -1,0 +1,1 @@
+_XPress is Copyright &copy; 2019 [Ahmed Elmalt](http://www.eknowledger.com/) under the [MIT license](https://raw.githubusercontent.com/eknowledger/XPress/master/LICENSE)._

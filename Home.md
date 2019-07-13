@@ -154,5 +154,3 @@ var e = "false or x lt 2";
 ```csharp
 var e = "(x ne null and x+1 gt 10) or (y ne null and (y*(5+1)-2) lt 5)";
 ```
-
-_XPress is Copyright &copy; 2019 [Ahmed Elmalt](http://www.eknowledger.com/) and other contributors under the [MIT license](https://raw.githubusercontent.com/eknowledger/XPress/master/LICENSE)._
